@@ -23,15 +23,7 @@ Photos on the [About](files/about/about.md) page are hosted in the bucket servin
 - Name: `<firstname>-309x309@1x.jpg`, lowercase.
 - Folder: team members in `profiles/`, Product Advisory Board in `profiles/pab/`, Open Web Docs in `profiles/owd/`.
 
-To convert a photo, either:
-
-- Use [Squoosh](https://squoosh.app): crop square around the face, resize to 309x309, choose MozJPEG, set quality to 50, and keep "Progressive rendering" (under advanced settings) enabled.
-- Or run ImageMagick (crops to a centered square, so check the face is not cut off). The input must already be sRGB, otherwise colors may shift. For other color profiles, add `-profile sRGB.icc` before `-strip`:
-
-  ```sh
-  magick input.jpg -resize '309x309^' -gravity center -extent 309x309 \
-    -colorspace sRGB -strip -interlace JPEG -quality 50 name-309x309@1x.jpg
-  ```
+To prepare a photo, first crop it to a square around the face in any image editor. Then optimize it with [Squoosh](https://squoosh.app): resize to 309x309, choose MozJPEG, set quality to 50, and keep "Progressive rendering" (under advanced settings) enabled.
 
 Add the image as the list item after the role in the person's `<team-member>` entry in `files/about/about.md`:
 
