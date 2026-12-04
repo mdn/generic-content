@@ -314,14 +314,10 @@ forefront of web development!
 
 #### Claas Augner
 
-- Senior Software Engineer
+- Staff Software Engineer
 - ![Profile picture of Class](https://mdn.dev/generic-content/about/profiles/claas-309x309@1x.jpg)
 - [@caugner](https://github.com/caugner)
-- Based in Paris, Claas has been working as a Software Engineer in the MDN team
-  since 2022. He is passionate about clean code and continuous improvement. He
-  enjoys entertaining (the team), and maintaining (the platform). Outside of
-  work, he loves baking rye sourdough breads and playing cooperative board
-  games.
+- Based in Paris, Claas started out as an MDN contributor before joining the MDN team at Mozilla in 2022. He maintains MDN’s browser compatibility data (BCD) and keeps the platform running smoothly while continuously improving it. A graduate of the Free University of Berlin, he wrote his master’s thesis on software telemetry. Before Mozilla, he worked as a software developer for Berlin-based vendors of project management and multimedia translation software.
 
 </team-member>
 <team-member>
@@ -391,16 +387,11 @@ forefront of web development!
 </team-member>
 <team-member>
 
-##### Dominique Hazael-Massieux
+##### François Daoust
 
-- Web Technology Expert including Web, W3C
-- ![Profile picture of Dominique](https://mdn.dev/generic-content/about/profiles/pab/dominique-309x309@1x.jpg)
-- Dominique Hazael-Massieux is part of the W3C staff, leading W3C
-  efforts in developer relations. Dom has been working for W3C since 2000,
-  and in addition to dev rel, is currently involved in the standardization
-  of WebRTC, WebNN and looking over the systemic impact of AI on the Web.
-  Dom also sits on the W3C Board of Directors and on the Open Web Docs
-  Governing Committee.
+- Director, Project & Process, W3C
+- ![Profile picture of Francois](https://mdn.dev/generic-content/about/profiles/pab/francois-309x309@1x.jpg)
+- François is part of the W3C staff, where he is responsible for project management, process execution, and chairs relationships and development. He also takes part in a number of community activities, including developer relations as co-chair of the Web Developer Experience (WebDX) Community Group, community support through the Community Group program and the organization of breakouts during W3C events, and the development of an Open Source Software program at W3C. François also sits on the Open Web Docs Governing Committee. On another front, François maintains Webref, a database of specifications with machine-readable references of CSS properties, definitions, IDL, and terms extracted from web specifications. 
 
 </team-member>
 <team-member>
@@ -457,16 +448,6 @@ forefront of web development!
 - ![Profile picture of Estelle](https://mdn.dev/generic-content/about/profiles/owd/estelle-309x309@1x.jpg)
 - [@estelle](https://github.com/estelle)
 - Estelle Weyl is a Sr. Technical Writer and Developer Advocate on the Open Web Docs team. She is a frontend engineer, writing CSS, JS and HTML since 1999. Estelle has always been a web standardista, advocating for a free, accessible, and performant web. Estelle has been documenting and teaching web standards since 2007, writing numerous books, blogs, and tutorials. She’s typing with her cat (who thinks he's a dog) and dog (who thinks she's a cat) in San Francisco.
-
-</team-member>
-<team-member>
-
-##### Queen Vinyl Da.i'gyu-Kazotetsu
-
-- Compat Data Engineer
-- ![Profile picture of Vinyl](https://mdn.dev/generic-content/about/profiles/owd/vinyl-309x309@1x.jpg)
-- [@queengooborg](https://github.com/queengooborg)
-- Vinyl works for Open Web Docs leading the browser compatibility data (BCD) project that millions of developers around the world rely on. Previously a contractor at Google and Mozilla and a long-time BCD community member, Vinyl has a lot of experience with compatibility on the open web. She was already the number #1 contributor to the BCD repository before officially joining our team! When she's not submitting pull requests to BCD, she's usually slicing blocks to the music in Beat Saber or staffing at various conventions across the globe.
 
 </team-member>
 </div>
