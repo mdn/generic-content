@@ -59,7 +59,7 @@ and technology category.
 You can also search for a specific feature by name or keyword to find the
 functionality you're looking for.
 
-![Search screenshot"](/assets/plus-docs/updates/updates_filter.png)
+![Search screenshot](/assets/plus-docs/updates/updates_filter.png)
 
 ## Curating your own collection of updates
 
