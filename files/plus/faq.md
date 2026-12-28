@@ -26,7 +26,7 @@ users.
 A three-tiered pricing model has been put in place in order to try and
 accommodate our users’ needs as much as possible:
 
-- _MDN Core_ - A free plan, for those ones who want to try out a limited version
+- _MDN Core_ - A free plan, for those who want to try out a limited version
   of the premium features.
 - _MDN Plus 5_ - A $5/month or $50/year plan that offers unlimited access to the
   premium features included in MDN Plus.

@@ -79,7 +79,7 @@ If you think an answer is incorrect or unhelpful, file an issue using the
 provided template, and one of our engineers will look into it and get back to
 you quickly.
 
-![Screenshot with Github issue template open](/assets/plus-docs/ai-help/issue-template.png)
+![Screenshot with GitHub issue template open](/assets/plus-docs/ai-help/issue-template.png)
 
 You can also use the dedicated feedback link on the AI Help page for general
 feedback about the feature.

@@ -59,7 +59,7 @@ there is now no reason to provide the "public" flag.
 
 The new HTTP Observatory was launched on MDN on July 2, 2024. The old Mozilla
 Observatory — containing HTTP Observatory plus other tools like TLS Observatory,
-SSH Observatory, and Third-party tests — has been sunset in October 2024.
+SSH Observatory, and Third-party tests — was sunset in October 2024.
 
 > **Note:** Historic scan data has been preserved, and is included in the
 > provided scan history for each domain.
